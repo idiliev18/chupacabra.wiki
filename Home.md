@@ -12,8 +12,6 @@
 <li> <a href = "#"> QA documentation about the Project </a> </li>
 <li><a href = "#"> Presentation about the Project</a> </li>
 </ul>
-<li><a href = "#"> Downloads</a> </li>
-<li><a href = "#"> Installation </a> </li>
 </ul>
 </strong>
 
