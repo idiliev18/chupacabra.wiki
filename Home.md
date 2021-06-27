@@ -7,6 +7,9 @@
 <li><a href = "#"> Documentation</a> </li>
 <ul>
 <li> <a href = "#"> Documentation about the Project </a> </li>
+<li> <a href = "#"> JavaScript documentation about the Project </a> </li>
+<li> <a href = "#"> Python documentation about the Project </a> </li>
+<li> <a href = "#"> QA documentation about the Project </a> </li>
 <li><a href = "#"> Presentation about the Project</a> </li>
 </ul>
 <li><a href = "#"> Downloads</a> </li>
