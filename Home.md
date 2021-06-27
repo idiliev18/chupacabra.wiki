@@ -3,7 +3,7 @@
 
 <strong>
 <ul>
-<li><a href = "#">  About us </a> </li>
+<li><a href = "./About-Us">  About us </a> </li>
 <li><a href = "./Documentations"> Documentation</a> </li>
 <ul>
 <li> <a href = "#"> Documentation about the Project </a> </li>
