@@ -4,7 +4,7 @@
 <strong>
 <ul>
 <li><a href = "#">  About us </a> </li>
-<li><a href = "Documentation.md"> Documentation</a> </li>
+<li><a href = "./Documentations"> Documentation</a> </li>
 <ul>
 <li> <a href = "#"> Documentation about the Project </a> </li>
 <li> <a href = "#"> JavaScript documentation about the Project </a> </li>
