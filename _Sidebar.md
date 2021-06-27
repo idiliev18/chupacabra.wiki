@@ -1,5 +1,5 @@
   * [Home](./Home)
-  * [Documentations](./Documentation)
+  * [Documentations](./Documentations)
 
 
 
