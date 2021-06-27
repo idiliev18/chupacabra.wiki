@@ -1,4 +1,4 @@
-<img src = "https://i.imgur.com/mH2VYtc.png" alt = "logo" width = 380px height = 138px>
+<img src = "https://i.imgur.com/mH2VYtc.png" alt = "logo">
 
   * [Home](./Home)
   * [Documentations](./Documentations)
