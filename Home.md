@@ -9,7 +9,8 @@
 <li> <a href = "https://codingburgas-my.sharepoint.com/:w:/g/personal/abpozharliev19_codingburgas_bg/EVYvc5ax0ZBHm_ey2aLwsdQBXRO6q5w0Pf3xb8VO7QV1ZQ?rtime=adaHSuo52Ug"> Documentation about the Project </a> </li>
 <li> <a href = "#"> JavaScript documentation about the Project </a> </li>
 <li> <a href = "#"> Python documentation about the Project </a> </li>
-<li> <a href = "#"> QA documentation about the Project </a> </li>
+<li> <a href = "#">Automated QA documentation about the Project </a> </li>
+<li> <a href = "#">Manual QA documentation about the Project </a> </li>
 <li><a href = "#"> Presentation about the Project</a> </li>
 </ul>
 </ul>
